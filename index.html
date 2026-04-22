@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown to May 5th</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Countdown to May 5th</h1>
+            <div class="current-time-container">
+                <span class="label">Current Time (Thailand):</span>
+                <span id="current-time" class="time-value">--:--:--</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="total-hours-container">
+                <div id="total-hours" class="total-hours-value">---</div>
+                <div class="total-hours-label">Total Hours Left</div>
+            </div>
+
+            <div class="countdown-grid">
+                <div class="time-box">
+                    <div id="days" class="time-number">--</div>
+                    <div class="time-label">Days</div>
+                </div>
+                <div class="time-box">
+                    <div id="hours" class="time-number">--</div>
+                    <div class="time-label">Hours</div>
+                </div>
+                <div class="time-box">
+                    <div id="minutes" class="time-number">--</div>
+                    <div class="time-label">Minutes</div>
+                </div>
+                <div class="time-box">
+                    <div id="seconds" class="time-number">--</div>
+                    <div class="time-label">Seconds</div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Target Date: May 5, 2026, Midnight (Thailand Time)</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
